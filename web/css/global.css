@@ -302,12 +302,12 @@ body {
     justify-content: center;
     font-size: 1.12rem;
     font-weight: 800;
-    color: var(--cocoa-dark);
+    color: var(--font-cream);
     letter-spacing: -0.01em;
-    border: 2px solid currentColor;
+    border: 2px solid var(--frame-gray);
     border-radius: var(--radius-pill);
     padding: 0.45rem 1.35rem;
-    background: transparent;
+    background-color: var(--frame-gray);
     margin: 0;
 }
 
@@ -443,8 +443,8 @@ body {
     color: var(--green-dark);
     font-weight: 900;
     text-transform: uppercase;
-    font-size: 0.72rem;
-    letter-spacing: 0.05em;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
     padding: 0.9rem 1.1rem;
     border-bottom: 1.5px solid var(--border-warm);
     text-align: left;
