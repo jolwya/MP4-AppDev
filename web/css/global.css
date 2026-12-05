@@ -62,10 +62,12 @@ body {
 /* HEADER */
 .app-header {
     width: 100%;
+    position: relative;
+    z-index: 10;
     background-color: var(--bg-inner);
     border-bottom: none;
     padding: 0.6rem 1rem;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
 }
 
 .header-inner {
@@ -302,7 +304,7 @@ body {
     font-weight: 800;
     color: var(--cocoa-dark);
     letter-spacing: -0.01em;
-    border: 2px solid var(--frame-border);
+    border: 2px solid currentColor;
     border-radius: var(--radius-pill);
     padding: 0.45rem 1.35rem;
     background: transparent;
@@ -320,7 +322,7 @@ body {
     font-weight: 700;
     padding: 0.6rem 1.25rem;
     border-radius: var(--radius-pill);
-    border: 2px solid var(--frame-border);
+    border: 2px solid currentColor;
     cursor: pointer;
     text-decoration: none;
     line-height: 1.2;
@@ -506,7 +508,7 @@ body {
 .app-footer {
     width: 100%;
     background-color: var(--green-header);
-    border-top: 2px solid var(--frame-border);
+    border-top: none;
     padding: 1rem 2rem;
     margin-top: auto;
 }
