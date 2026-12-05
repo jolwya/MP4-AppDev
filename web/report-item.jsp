@@ -14,7 +14,7 @@
 
 <div class="card" style="max-width: 820px; margin: 0 auto;">
     <div class="card-title">
-        <span>Surrender / Report Lost Item</span>
+        <span>Report Lost Item</span>
     </div>
 
     <% if (request.getParameter("error") != null) { %>
