@@ -14,10 +14,9 @@
 %>
 <jsp:include page="/WEB-INF/includes/header.jsp" />
 
-<div class="card">
-    <div class="card-title">
-        <span>Student Custody Feed</span>
-    </div>
+<div class="page-title-chip-wrap">
+    <h2 class="page-title-chip">Student Custody Feed</h2>
+</div>
 
     <% if ("added".equals(request.getParameter("status"))) { %>
         <div class="alert alert-success">Your found item report has been logged!</div>

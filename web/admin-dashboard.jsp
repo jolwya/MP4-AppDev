@@ -14,10 +14,9 @@
 %>
 <jsp:include page="/WEB-INF/includes/header.jsp" />
 
-<div class="card">
-    <div class="card-title">
-        <span>Admin Console</span>
-    </div>
+<div class="page-title-chip-wrap">
+    <h2 class="page-title-chip">Admin Console</h2>
+</div>
 
     <% if ("claimed".equals(request.getParameter("status"))) { %>
         <div class="alert alert-success">Item marked as CLAIMED.</div>

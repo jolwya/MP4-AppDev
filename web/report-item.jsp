@@ -12,9 +12,9 @@
 %>
 <jsp:include page="/WEB-INF/includes/header.jsp" />
 
-<div class="card" style="max-width: 820px; margin: 0 auto;">
-    <div class="card-title">
-        <span>Report Lost Item</span>
+<div style="max-width: 820px; margin: 0 auto;">
+    <div class="page-title-chip-wrap">
+        <h2 class="page-title-chip">Report Lost Item</h2>
     </div>
 
     <% if (request.getParameter("error") != null) { %>
