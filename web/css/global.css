@@ -239,20 +239,19 @@ body {
 /* FRAME */
 .kiosk-frame {
     width: 100%;
-    background-color: var(--frame-gray);
-    border: 2px solid var(--frame-border);
-    border-radius: var(--radius-frame);
-    box-shadow: var(--frame-shadow);
-    padding: 14px;
-    overflow: hidden;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
 }
 
-/* INNER CONTENT*/
+/* INNER CONTENT */
 .main-container {
-    background-color: var(--bg-inner);
-    border-radius: calc(var(--radius-frame) - 8px);
-    border: 2px solid var(--frame-border);
+    background-color: var(--bg-card);
+    border-radius: var(--radius-frame);
+    border: none;
     padding: 2rem;
+    box-shadow: var(--shadow-card);
 }
 
 /* GRIDS */

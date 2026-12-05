@@ -30,12 +30,7 @@
                 <h1 class="header-title">Lost &amp; Found</h1>
             </div>
             <div class="header-right">
-                <div style="display: flex; align-items: center; gap: 0.75rem;">
-                    <div class="course-text">ICS2608</div>
-                    <% if (currentUser == null) { %>
-                        <a href="<%= contextPath %>/login.jsp" class="btn btn-sm btn-login">Login</a>
-                    <% } %>
-                </div>
+                <div class="course-text">ICS2608</div>
                 <div class="member-chip">
                     Amparo, Caitlin Julia &bull; Reyes, Aisha Jullienne &bull; Lorenzo, Jillianne
                 </div>
