@@ -56,14 +56,16 @@
             <div class="form-group">
                 <label for="locationFound">Location Found *</label>
                 <select id="locationFound" name="locationFound" class="form-control" required>
-                    <option value="Central Library">Central Library</option>
+                    <option value="Central Laboratory">Central Laboratory</option>
                     <option value="Main Building">Main Building</option>
-                    <option value="Roque Ruano Bldg">Roque Ruaño Building</option>
-                    <option value="Albertus Magnus Bldg">Albertus Magnus Building</option>
+                    <option value="Beato Angelico Building">Beato Angelico Building</option>
+                    <option value="Buenaventura Garcia Paredes, O.P. Building">Buenaventura Garcia Paredes, O.P. Building</option>
+                    <option value="Roque Ruano Building">Roque Ruaño Building</option>
+                    <option value="Albertus Magnus Building">Albertus Magnus Building</option>
                     <option value="St. Martin de Porres Building">St. Martin de Porres Building</option>
-                    <option value="St. Raymund Bldg">St. Raymund de Peñafort Building</option>
+                    <option value="St. Raymund de Peñafort Building">St. Raymund de Peñafort Building</option>
                     <option value="Q-Pavilion">Quadricentennial Pavilion</option>
-                    <option value="Botanical Garden">St. Pier Giorgio Frassati, O.P. Building</option>
+                    <option value="St. Pier Giorgio Frassati, O.P. Building">St. Pier Giorgio Frassati, O.P. Building</option>
                 </select>
             </div>
 

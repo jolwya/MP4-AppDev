@@ -21,7 +21,6 @@
             ICS2608 MACHINE PROBLEM 4 (MP4)
         </div>
         <div class="footer-date">
-            Context Initialized (Listener): 
             <span>${applicationScope.serverLaunchTime != null ? applicationScope.serverLaunchTime : "Active Session"}</span>
             &nbsp;•&nbsp;
             Live Server Time: 
