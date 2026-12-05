@@ -47,12 +47,12 @@ and open the template in the editor.
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    font-family: "Helvetica", Arial, sans-serif;
 }
 
 body {
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 55%, var(--sky-bottom) 100%);
-    background-attachment: fixed;
+    font-family: "Helvetica", Arial, sans-serif;
+    background: var(--frame-gray);
     color: var(--cocoa-dark);
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
@@ -67,7 +67,7 @@ body {
     background-color: var(--green-header);
     background-image: radial-gradient(var(--green-dot) 2px, transparent 2px);
     background-size: 16px 16px;
-    border-bottom: 3px solid var(--frame-border);
+    border-bottom: 2px solid var(--frame-border);
     padding: 0.8rem 2rem;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
 }
@@ -115,7 +115,7 @@ body {
     display: inline-flex;
     align-items: center;
     background-color: var(--green-dark);
-    border: 1.5px solid rgba(255, 255, 255, 0.35);
+    border: 2px solid rgba(255, 255, 255, 0.35);
     color: var(--font-cream);
     font-size: 0.76rem;
     font-weight: 700;
@@ -140,7 +140,7 @@ body {
     flex-shrink: 0;
     background-color: var(--frame-gray);
     color: var(--font-cream);
-    border-right: 3px solid var(--frame-border);
+    border-right: 2px solid var(--frame-border);
     padding: 1.25rem 0.9rem;
     display: flex;
     flex-direction: column;
@@ -240,7 +240,7 @@ body {
 .kiosk-frame {
     width: 100%;
     background-color: var(--frame-gray);
-    border: 3px solid var(--frame-border);
+    border: 2px solid var(--frame-border);
     border-radius: var(--radius-frame);
     box-shadow: var(--frame-shadow);
     padding: 14px;
@@ -375,7 +375,7 @@ body {
     font-weight: 700;
     padding: 0.6rem 1.25rem;
     border-radius: var(--radius-pill);
-    border: 1.5px solid var(--frame-border);
+    border: 2px solid var(--frame-border);
     cursor: pointer;
     text-decoration: none;
     line-height: 1.2;
@@ -429,9 +429,13 @@ body {
 }
 
 .btn-login {
-    background-color: var(--green-dark);
+    background-color: var(--font-cream);
     border-color: var(--frame-border);
-    color: #FFFFFF;
+    color: var(--frame-border);
+}
+
+.btn-login:hover {
+    background-color: var(--butter-light);
 }
 
 .btn-logout {
@@ -560,7 +564,7 @@ body {
     background-color: var(--green-header);
     background-image: radial-gradient(var(--green-dot) 2px, transparent 2px);
     background-size: 16px 16px;
-    border-top: 3px solid var(--frame-border);
+    border-top: 2px solid var(--frame-border);
     padding: 1.5rem 1.5rem;
     display: flex;
     flex-direction: column;
@@ -604,7 +608,7 @@ body {
     .app-sidebar {
         width: 100%;
         border-right: none;
-        border-bottom: 3px solid var(--frame-border);
+        border-bottom: 2px solid var(--frame-border);
         padding: 0.9rem 1rem;
     }
     .header-inner {

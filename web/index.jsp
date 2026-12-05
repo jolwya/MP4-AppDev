@@ -46,7 +46,7 @@
         <p style="color: var(--cocoa-muted); margin-bottom: 1.25rem; font-size: 0.92rem;">
             Authenticate with your student or campus personnel account to file claims, view locker locations, or manage records.
         </p>
-        <a href="<%= contextPath %>/login.jsp" class="btn btn-primary">Sign In to Claim &rarr;</a>
+        <a href="<%= contextPath %>/login.jsp" class="btn btn-login">Sign In to Claim &rarr;</a>
     </div>
 </div>
 

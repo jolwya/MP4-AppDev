@@ -43,7 +43,7 @@
             <input type="password" id="password" name="password" class="form-control" placeholder="Enter password" required>
         </div>
 
-        <button type="submit" class="btn btn-primary btn-block">Sign In &rarr;</button>
+        <button type="submit" class="btn btn-login btn-block">Sign In &rarr;</button>
     </form>
 </div>
 
