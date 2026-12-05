@@ -494,6 +494,7 @@ body {
     font-size: 0.88rem;
     letter-spacing: 0.05em;
     text-shadow: none;
+    text-align: left;
 }
 
 .footer-date {
