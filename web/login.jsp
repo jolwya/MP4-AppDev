@@ -14,7 +14,7 @@
 %>
 <jsp:include page="/WEB-INF/includes/header.jsp" />
 
-<div class="card" style="max-width: 480px; margin: 0 auto;">
+<div class="card" style="max-width: 480px; margin: 0 auto; background-color: var(--bg-inner);">
     <div class="card-title">
         <span>Campus Sign In</span>
         <span class="badge badge-blue">Auth</span>

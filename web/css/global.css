@@ -247,11 +247,11 @@ body {
 
 /* INNER CONTENT */
 .main-container {
-    background-color: var(--bg-card);
-    border-radius: var(--radius-frame);
+    background: transparent;
+    border-radius: 0;
     border: none;
-    padding: 2rem;
-    box-shadow: var(--shadow-card);
+    padding: 0;
+    box-shadow: none;
 }
 
 /* GRIDS */
