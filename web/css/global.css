@@ -322,7 +322,7 @@ body {
     font-weight: 700;
     padding: 0.6rem 1.25rem;
     border-radius: var(--radius-pill);
-    border: 2px solid currentColor;
+    border: 2px solid var(--frame-border);
     cursor: pointer;
     text-decoration: none;
     line-height: 1.2;
@@ -507,10 +507,13 @@ body {
 /* FOOTER */
 .app-footer {
     width: 100%;
+    position: relative;
+    z-index: 10;
     background-color: var(--green-header);
     border-top: none;
     padding: 1rem 2rem;
     margin-top: auto;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.22);
 }
 
 .footer-inner {
