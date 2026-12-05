@@ -94,7 +94,7 @@
         </div>
 
         <div class="form-group">
-            <label for="description">Item Description &amp; Distinct Marks</label>
+            <label for="description">Item Description</label>
             <input type="text" id="description" name="description" class="form-control" placeholder="e.g., Black pouch, green Snoopy sticker on lid, minor scratch on corner">
         </div>
 
