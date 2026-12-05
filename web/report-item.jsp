@@ -68,7 +68,7 @@
             </div>
 
             <div class="form-group">
-                <label for="lockerStation">Assigned Custody Locker / Station *</label>
+                <label for="lockerStation">Assigned Custody Locker *</label>
                 <select id="lockerStation" name="lockerStation" class="form-control" required>
                     <option value="Locker A-01 (Security Office)">Locker A-01 (Security Office)</option>
                     <option value="Locker A-02 (Central Desk)">Locker A-02 (Central Desk)</option>
