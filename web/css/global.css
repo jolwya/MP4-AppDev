@@ -68,6 +68,8 @@ body {
     border-bottom: 2px solid var(--frame-border);
     padding: 0.6rem 2rem;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    display: flex;
+    justify-content: space-between;
 }
 
 .header-inner {
