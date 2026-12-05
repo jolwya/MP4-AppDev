@@ -71,7 +71,7 @@ body {
 }
 
 .header-inner {
-    max-width: nonepx;
+    max-width: none px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
