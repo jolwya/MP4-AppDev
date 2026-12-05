@@ -97,7 +97,7 @@
         </div>
 
         <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
-            <a href="index.jsp" class="btn btn-secondary">&larr; Return to Public Feed</a>
+            <a href="index.jsp" class="btn btn-secondary">&larr; Return to Home</a>
             <button type="submit" class="btn btn-success">Submit Custody Record &rarr;</button>
         </div>
     </form>

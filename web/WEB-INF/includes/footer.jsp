@@ -5,7 +5,11 @@
 --%>
 
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-<%@ page import="java.text.SimpleDateFormat, java.util.Date" %>
+<%@ page import="java.text.SimpleDateFormat, java.util.Date, java.util.concurrent.atomic.AtomicInteger" %>
+<%
+    AtomicInteger counter = (AtomicInteger) application.getAttribute("visitorCounter");
+    int visitorCount = (counter != null) ? counter.incrementAndGet() : 0;
+%>
 
             </main>
         </div>
@@ -22,6 +26,9 @@
             &nbsp;•&nbsp;
             Live Server Time: 
             <span><%= new SimpleDateFormat("MMMM dd, yyyy - hh:mm:ss a").format(new Date()) %></span>
+            &nbsp;•&nbsp;
+            Public Visitors: 
+            <span><%= visitorCount %></span>
         </div>
     </footer>
 

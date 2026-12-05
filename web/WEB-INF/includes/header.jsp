@@ -10,7 +10,6 @@
     String contextPath = request.getContextPath();
     User currentUser = (User) session.getAttribute("currentUser");
     String currentUri = request.getRequestURI();
-    boolean isFeed = currentUri.endsWith("/index.jsp") || currentUri.equals(contextPath + "/") || currentUri.equals(contextPath);
     boolean isReport = currentUri.endsWith("/report-item.jsp");
     boolean isAdminDash = currentUri.endsWith("/admin-dashboard.jsp");
     boolean isStudentDash = currentUri.endsWith("/student-dashboard.jsp");
@@ -43,15 +42,6 @@
         <aside class="app-sidebar">
             <div class="sidebar-section-label">Navigation</div>
             <nav class="sidebar-nav">
-                <a href="<%= contextPath %>/index.jsp" class="sidebar-link <%= isFeed ? "active" : "" %>">
-                    <svg class="sidebar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <rect x="3" y="3" width="7" height="7" rx="1"></rect>
-                        <rect x="14" y="3" width="7" height="7" rx="1"></rect>
-                        <rect x="3" y="14" width="7" height="7" rx="1"></rect>
-                        <rect x="14" y="14" width="7" height="7" rx="1"></rect>
-                    </svg>
-                    <span>Public Feed</span>
-                </a>
                 <a href="<%= contextPath %>/report-item.jsp" class="sidebar-link <%= isReport ? "active" : "" %>">
                     <svg class="sidebar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M12 5v14"></path>
