@@ -10,6 +10,7 @@
             </main>
         </div>
     </div>
+    </div>
 
     <footer class="app-footer">
         <div class="footer-identifier">
