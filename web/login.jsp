@@ -16,7 +16,7 @@
 
 <div class="card" style="max-width: 480px; margin: 0 auto; background-color: var(--bg-inner);">
     <div class="card-title">
-        <span>Campus Sign In</span>
+        <span>Sign In</span>
     </div>
 
     <% if ("invalid".equals(request.getParameter("error"))) { %>
