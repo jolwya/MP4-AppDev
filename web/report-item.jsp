@@ -35,7 +35,7 @@
 
         <div class="grid-2">
             <div class="form-group">
-                <label for="itemName">Item Name / Title *</label>
+                <label for="itemName">Item Name *</label>
                 <input type="text" id="itemName" name="itemName" class="form-control" placeholder="e.g., Casio fx-991EX, Hydro Flask 32oz, UST ID" required>
             </div>
 
@@ -54,15 +54,16 @@
 
         <div class="grid-2">
             <div class="form-group">
-                <label for="locationFound">Location Found / Surrendered *</label>
+                <label for="locationFound">Location Found *</label>
                 <select id="locationFound" name="locationFound" class="form-control" required>
                     <option value="Central Library">Central Library</option>
                     <option value="Main Building">Main Building</option>
-                    <option value="Roque Ruano Bldg">Roque Ruaño Building (Engineering)</option>
-                    <option value="Albertus Magnus Bldg">Albertus Magnus Building (Education)</option>
-                    <option value="St. Raymund Bldg">St. Raymund de Peñafort (AB / Commerce)</option>
+                    <option value="Roque Ruano Bldg">Roque Ruaño Building</option>
+                    <option value="Albertus Magnus Bldg">Albertus Magnus Building</option>
+                    <option value="St. Martin de Porres Building">St. Martin de Porres Building</option>
+                    <option value="St. Raymund Bldg">St. Raymund de Peñafort Building</option>
                     <option value="Q-Pavilion">Quadricentennial Pavilion</option>
-                    <option value="Botanical Garden">Botanical Garden / Plaza Mayor</option>
+                    <option value="Botanical Garden">St. Pier Giorgio Frassati, O.P. Building</option>
                 </select>
             </div>
 
