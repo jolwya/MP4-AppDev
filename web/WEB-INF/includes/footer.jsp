@@ -17,17 +17,21 @@
     </div>
 
     <footer class="app-footer">
-        <div class="footer-identifier">
-            ICS2608 MACHINE PROBLEM 4 (MP4)
-        </div>
-        <div class="footer-date">
-            <span>${applicationScope.serverLaunchTime != null ? applicationScope.serverLaunchTime : "Active Session"}</span>
-            &nbsp;•&nbsp;
-            Live Server Time: 
-            <span><%= new SimpleDateFormat("MMMM dd, yyyy - hh:mm:ss a").format(new Date()) %></span>
-            &nbsp;•&nbsp;
-            Public Visitors: 
-            <span><%= visitorCount %></span>
+        <div class="footer-inner">
+            <div class="footer-left">
+                <div class="footer-identifier">MACHINE PROBLEM 4 (MP4)</div>
+                <div class="footer-date">
+                    <span>${applicationScope.serverLaunchTime != null ? applicationScope.serverLaunchTime : "Active Session"}</span>
+                </div>
+            </div>
+            <div class="footer-right">
+                <div class="footer-date">
+                    Live Server Time: <span><%= new SimpleDateFormat("MMMM dd, yyyy - hh:mm:ss a").format(new Date()) %></span>
+                </div>
+                <div class="footer-date">
+                    Public Visitors: <span><%= visitorCount %></span>
+                </div>
+            </div>
         </div>
     </footer>
 
