@@ -41,7 +41,7 @@
                         <path d="M12 5v14"></path>
                         <path d="M5 12h14"></path>
                     </svg>
-                    <span>Report Found Item</span>
+                    <span>Report Lost Item</span>
                 </a>
                 <% if ("ADMIN".equalsIgnoreCase(currentUser.getRole())) { %>
                     <a href="<%= contextPath %>/admin-dashboard.jsp" class="sidebar-link <%= isAdminDash ? "active" : "" %>">

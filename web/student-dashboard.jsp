@@ -14,8 +14,9 @@
 %>
 <jsp:include page="/WEB-INF/includes/header.jsp" />
 
-<div class="page-title-chip-wrap">
+<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
     <h2 class="page-title-chip">Student Custody Feed</h2>
+    <a href="<%= contextPath %>/report-item.jsp" class="btn btn-success">+ Report Found Item</a>
 </div>
 
     <% if ("added".equals(request.getParameter("status"))) { %>
@@ -23,10 +24,6 @@
     <% } else if ("unauthorized".equals(request.getParameter("error"))) { %>
         <div class="alert alert-danger">Only campus security administrators can mark items as claimed.</div>
     <% } %>
-
-    <div style="margin-bottom: 1.25rem;">
-        <a href="<%= contextPath %>/report-item.jsp" class="btn btn-success">+ Report Found Item</a>
-    </div>
 
     <div class="table-responsive">
         <table class="data-table">
