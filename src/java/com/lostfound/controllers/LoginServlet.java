@@ -7,7 +7,6 @@ package com.lostfound.controllers;
 
 import com.lostfound.models.User;
 import java.io.IOException;
-import java.util.Set;
 import java.util.concurrent.atomic.AtomicInteger;
 import javax.servlet.*;
 import javax.servlet.http.*;

@@ -312,56 +312,6 @@ body {
 }
 
 
-/* HERO BANNER */
-.hero-banner {
-    background: linear-gradient(180deg, #E6F4FC 0%, #E7F2D8 100%);
-    border: 2px solid var(--border-warm);
-    border-radius: var(--radius-lg);
-    padding: 2rem 1.75rem;
-    text-align: center;
-    box-shadow: var(--shadow-card);
-    margin-bottom: 1.5rem;
-}
-
-.hero-banner h2 {
-    font-size: 1.85rem;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    color: var(--cocoa-dark);
-    margin-bottom: 0.45rem;
-}
-
-.hero-banner p {
-    font-size: 0.96rem;
-    color: var(--cocoa-dark);
-    opacity: 0.85;
-    max-width: 580px;
-    margin: 0 auto 1.25rem auto;
-}
-
-.visitor-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.65rem;
-    background-color: #FFFFFF;
-    border: 2px solid var(--frame-border);
-    color: var(--cocoa-dark);
-    padding: 0.35rem 0.6rem 0.35rem 1rem;
-    border-radius: var(--radius-pill);
-    font-weight: 700;
-    font-size: 0.88rem;
-    box-shadow: 0 2px 0 rgba(44, 35, 27, 0.15);
-}
-
-.visitor-count {
-    background-color: var(--green-header);
-    color: #FFFFFF;
-    padding: 0.2rem 0.65rem;
-    border-radius: var(--radius-pill);
-    font-size: 0.82rem;
-    font-weight: 800;
-}
-
 /* BUTTON SYSTEM */
 .btn {
     display: inline-flex;
