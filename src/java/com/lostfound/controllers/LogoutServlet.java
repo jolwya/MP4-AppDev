@@ -24,7 +24,7 @@ public class LogoutServlet extends HttpServlet{
             session.invalidate();//fetch current sessions
         }
         
-        response.setHeader("Cache-control", "no-cache, no store, must-revalidate");
+        response.setHeader("Cache-Control", "no-cache, no-store, must-revalidate");
         response.setHeader("Pragma", "no-cache");
         response.setDateHeader("Expires", 0);//prevent from back, not forward&backward
         

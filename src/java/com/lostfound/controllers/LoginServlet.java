@@ -18,11 +18,6 @@ import javax.servlet.http.*;
  */
 public class LoginServlet extends HttpServlet{
     
-    private String adminUser;
-    private String adminPass;
-    private String studentUser;
-    private String studentPass;
-    
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException{
         
@@ -34,7 +29,7 @@ public class LoginServlet extends HttpServlet{
         String studentUser=getInitParameter("studentUser");
         String studentPass=getInitParameter("studentPass");//reads configed
         
-        AtomicInteger counter=(AtomicInteger) getServletContext().getAttribute("cisitorCounter");
+        AtomicInteger counter=(AtomicInteger) getServletContext().getAttribute("visitorCounter");
         if(counter!=null){
             counter.incrementAndGet();
         }//++visitorCounter

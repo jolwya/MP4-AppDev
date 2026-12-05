@@ -14,7 +14,7 @@ import java.util.Date;
  */
 public class LostItem implements Serializable {
 
-    private static final long serialVaersionUID = 1L;
+    private static final long serialVersionUID = 1L;
 
     private int id;
     private String title;
@@ -108,7 +108,7 @@ public class LostItem implements Serializable {
         this.dateReported = dateReported;
     }
 
-    public Date detDateClaimed() {
+    public Date getDateClaimed() {
         return dateClaimed;
     }
 
