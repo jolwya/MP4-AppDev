@@ -17,7 +17,6 @@
 <div class="card">
     <div class="card-title">
         <span>Security Console</span>
-        <span class="badge badge-green">Admin</span>
     </div>
 
     <% if ("claimed".equals(request.getParameter("status"))) { %>

@@ -17,7 +17,6 @@
 <div class="card">
     <div class="card-title">
         <span>Student Custody Feed &amp; Claims</span>
-        <span class="badge badge-blue">Student</span>
     </div>
 
     <% if ("added".equals(request.getParameter("status"))) { %>

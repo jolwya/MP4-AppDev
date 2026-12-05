@@ -15,7 +15,6 @@
 <div class="card" style="max-width: 820px; margin: 0 auto;">
     <div class="card-title">
         <span>Surrender / Report Lost Item</span>
-        <span class="badge badge-green">Custody Form</span>
     </div>
 
     <% if (request.getParameter("error") != null) { %>
