@@ -587,6 +587,14 @@ body {
     .app-footer {
         padding: 1rem;
     }
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-left,
+    .footer-right {
+        text-align: center;
+    }
     .footer-date {
         line-height: 1.6;
     }
