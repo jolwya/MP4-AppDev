@@ -73,6 +73,6 @@
         </aside>
         <% } %>
 
-        <div class="page-wrapper">
+        <div class="page-wrapper <%= (isReport || isAdminDash || isStudentDash) ? "cream-page" : "" %>">
             <div class="kiosk-frame">
                 <main class="main-container">
