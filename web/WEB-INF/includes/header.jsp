@@ -5,7 +5,7 @@
 --%>
 
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-<%@ page import="models.User" %>
+<%@ page import="com.lostfound.models.User" %>
 <%
     String contextPath = request.getContextPath();
     User currentUser = (User) session.getAttribute("currentUser");
@@ -16,7 +16,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lost &amp; Found</title>
-    <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="<%= contextPath %>/css/global.css">
 </head>
 <body>

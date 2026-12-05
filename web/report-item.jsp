@@ -5,7 +5,7 @@
 --%>
 
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-<%@ page import="models.User" %>
+<%@ page import="com.lostfound.models.User" %>
 <%
     String contextPath = request.getContextPath();
     User currentUser = (User) session.getAttribute("currentUser");

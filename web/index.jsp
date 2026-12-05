@@ -8,7 +8,7 @@
 <%@ page import="java.util.concurrent.atomic.AtomicInteger" %>
 <%@ page import="java.util.Calendar" %>
 <%@ page import="java.util.List" %>
-<%@ page import="models.LostItem" %>
+<%@ page import="com.lostfound.models.LostItem" %>
 <%
     String contextPath = request.getContextPath();
 
@@ -29,7 +29,7 @@
     }
 
     @SuppressWarnings("unchecked")
-    List<LostItem> items = (List<LostItem>) application.getAttribute("itemsList");
+    List<LostItem> items = (List<LostItem>) application.getAttribute("globalItemList");
 %>
 <jsp:include page="/WEB-INF/includes/header.jsp" />
 
@@ -90,18 +90,18 @@
                             String badgeClass = "badge-yellow";
                             if ("Claimed".equalsIgnoreCase(item.getStatus())) {
                                 badgeClass = "badge-green";
-                            } else if ("Surrendered".equalsIgnoreCase(item.getStatus())) {
+                            } else if ("Surrendered".equalsIgnoreCase(item.getStatus()) || "Reported".equalsIgnoreCase(item.getStatus())) {
                                 badgeClass = "badge-blue";
                             } else if ("Disposed".equalsIgnoreCase(item.getStatus())) {
                                 badgeClass = "badge-red";
                             }
                 %>
                 <tr>
-                    <td><strong><%= item.getId() %></strong></td>
-                    <td><%= item.getItemName() %></td>
+                    <td><strong>#LF-<%= item.getId() %></strong></td>
+                    <td><%= item.getTitle() %></td>
                     <td><%= item.getCategory() %></td>
                     <td><%= item.getLocationFound() %></td>
-                    <td><%= item.getLockerStation() %></td>
+                    <td><%= item.getLocker() %></td>
                     <td><span class="badge <%= badgeClass %>"><%= item.getStatus() %></span></td>
                 </tr>
                 <%

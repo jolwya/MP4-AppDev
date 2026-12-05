@@ -17,7 +17,7 @@
         </div>
         <div class="footer-date">
             Context Initialized (Listener): 
-            <span>${applicationScope.appDate != null ? applicationScope.appDate : "Active Session"}</span>
+            <span>${applicationScope.serverLaunchTime != null ? applicationScope.serverLaunchTime : "Active Session"}</span>
             &nbsp;•&nbsp;
             Live Server Time: 
             <span><%= new SimpleDateFormat("MMMM dd, yyyy - hh:mm:ss a").format(new Date()) %></span>
