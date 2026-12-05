@@ -97,7 +97,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
-    gap: 4px;
+    gap: 0.5rem;
     text-align: right;
 }
 
@@ -117,7 +117,7 @@ body {
     color: var(--font-cream);
     font-size: 0.76rem;
     font-weight: 700;
-    padding: 0.25rem 0.75rem;
+    padding: 0.35rem 0.9rem;
     border-radius: var(--radius-pill);
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
     white-space: normal;
@@ -521,7 +521,7 @@ body {
 .badge {
     display: inline-flex;
     align-items: center;
-    padding: 0.25rem 0.75rem;
+    padding: 0.35rem 0.9rem;
     border-radius: var(--radius-pill);
     font-size: 0.72rem;
     font-weight: 800;
