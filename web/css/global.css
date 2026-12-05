@@ -587,21 +587,14 @@ body {
     }
     .header-inner {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
         gap: 0.35rem;
     }
-    .header-right {
-        align-items: flex-start;
-        text-align: left;
-        width: 100%;
-    }
-    .member-chip {
-        text-align: left;
-        font-size: 0.72rem;
-        padding: 0.25rem 0.65rem;
-    }
     .header-title {
-        font-size: 1.45rem;
+        font-size: 1.15rem;
+    }
+    .header-meta {
+        font-size: 0.82rem;
     }
     .page-wrapper {
         width: 100%;

@@ -26,15 +26,8 @@
 
     <header class="app-header">
         <div class="header-inner">
-            <div class="header-brand">
-                <h1 class="header-title">Lost &amp; Found</h1>
-            </div>
-            <div class="header-right">
-                <div class="course-text">ICS2608</div>
-                <div class="member-chip">
-                    Amparo, Caitlin Julia &bull; Reyes, Aisha Jullienne &bull; Lorenzo, Jillianne
-                </div>
-            </div>
+            <span class="header-title">Lost &amp; Found</span>
+            <span class="header-meta">ICS2608 &bull; Amparo, Caitlin Julia &bull; Reyes, Aisha Jullienne &bull; Lorenzo, Jillianne</span>
         </div>
     </header>
 
