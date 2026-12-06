@@ -7,6 +7,10 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <%@ page import="com.lostfound.models.User" %>
 <%
+    response.setHeader("Cache-Control", "no-cache, no-store, must-revalidate");
+    response.setHeader("Pragma", "no-cache");
+    response.setDateHeader("Expires", 0);
+
     String contextPath = request.getContextPath();
     User currentUser = (User) session.getAttribute("currentUser");
     String currentUri = request.getRequestURI();

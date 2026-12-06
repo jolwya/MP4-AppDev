@@ -6,7 +6,11 @@
 package com.lostfound.listeners;
 
 import com.lostfound.models.LostItem;
+import java.text.SimpleDateFormat;
 import java.util.*;
+import java.util.concurrent.Executors;
+import java.util.concurrent.ScheduledExecutorService;
+import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicInteger;
 import javax.servlet.*;
 
@@ -16,12 +20,24 @@ import javax.servlet.*;
  * @author JIllianne
  */
 public class AppContextListener implements ServletContextListener{
+    private ScheduledExecutorService timeUpdater;
+
     @Override
     public void contextInitialized(ServletContextEvent sce){
-        ServletContext context=sce.getServletContext();
+        final ServletContext context=sce.getServletContext();
+        final SimpleDateFormat formatter = new SimpleDateFormat("MMMM dd, yyyy - hh:mm:ss a");
         
         context.setAttribute("visitorCounter", new AtomicInteger(0)); //visitor counter
         context.setAttribute("serverLaunchTime", new Date());//server launch date
+        context.setAttribute("currentDateTime", formatter.format(new Date()));
+
+        timeUpdater = Executors.newSingleThreadScheduledExecutor();
+        timeUpdater.scheduleAtFixedRate(new Runnable() {
+            @Override
+            public void run() {
+                context.setAttribute("currentDateTime", formatter.format(new Date()));
+            }
+        }, 1, 1, TimeUnit.SECONDS);
         List<LostItem> globalItemList=new ArrayList<LostItem>();//memory
         
         //TEst SAmple
@@ -54,5 +70,8 @@ public class AppContextListener implements ServletContextListener{
     
     @Override
     public void contextDestroyed(ServletContextEvent sce){
+        if (timeUpdater != null) {
+            timeUpdater.shutdownNow();
+        }
     }
 }
