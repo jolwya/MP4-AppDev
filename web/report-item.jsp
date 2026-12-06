@@ -9,6 +9,10 @@
 <%
     String contextPath = request.getContextPath();
     User currentUser = (User) session.getAttribute("currentUser");
+    if (currentUser == null) {
+        response.sendRedirect(contextPath + "/login.jsp");
+        return;
+    }
 %>
 <jsp:include page="/WEB-INF/includes/header.jsp" />
 
