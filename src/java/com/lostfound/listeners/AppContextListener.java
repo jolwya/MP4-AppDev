@@ -28,7 +28,6 @@ public class AppContextListener implements ServletContextListener{
         final SimpleDateFormat formatter = new SimpleDateFormat("MMMM dd, yyyy - hh:mm:ss a");
         
         context.setAttribute("visitorCounter", new AtomicInteger(0)); //visitor counter
-        context.setAttribute("serverLaunchTime", new Date());//server launch date
         context.setAttribute("currentDateTime", formatter.format(new Date()));
 
         timeUpdater = Executors.newSingleThreadScheduledExecutor();

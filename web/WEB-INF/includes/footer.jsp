@@ -29,13 +29,10 @@
             <div class="footer-left">
                 <div class="footer-identifier">MACHINE PROBLEM 4 (MP4)</div>
                 <div class="footer-date">
-                    <span>${applicationScope.serverLaunchTime != null ? applicationScope.serverLaunchTime : "Active Session"}</span>
+                    Live Server Time: <span><%= (currentDateTime != null) ? currentDateTime : "Unavailable" %></span>
                 </div>
             </div>
             <div class="footer-right">
-                <div class="footer-date">
-                    Live Server Time: <span><%= (currentDateTime != null) ? currentDateTime : "Unavailable" %></span>
-                </div>
                 <div class="footer-date">
                     Public Visitors: <span><%= visitorCount %></span>
                 </div>
