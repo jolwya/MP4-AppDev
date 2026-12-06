@@ -21,18 +21,6 @@
         <h2 class="page-title-chip">Report Lost Item</h2>
     </div>
 
-    <% if (request.getParameter("error") != null) { %>
-        <div class="alert alert-danger">
-            Please fill in all mandatory fields marked with an asterisk (*).
-        </div>
-    <% } %>
-
-    <% if (request.getParameter("success") != null) { %>
-        <div class="alert alert-success">
-            Item custody record logged successfully! The item has been placed in verification queue.
-        </div>
-    <% } %>
-
     <form action="<%= contextPath %>/item" method="POST">
         <input type="hidden" name="action" value="reportItem">
 

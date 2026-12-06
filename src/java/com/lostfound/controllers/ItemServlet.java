@@ -30,18 +30,12 @@ public class ItemServlet extends HttpServlet {
         
         List<LostItem> globalItemList=(List<LostItem>) getServletContext().getAttribute("globalItemList");//retrieve app-scope list
         
-        if("add".equalsIgnoreCase(action) || "reportItem".equalsIgnoreCase(action)){
-            String title=request.getParameter("title");
-            if (title == null || title.trim().isEmpty()) {
-                title = request.getParameter("itemName");
-            }
+        if("reportItem".equalsIgnoreCase(action)){
+            String title = request.getParameter("itemName");
             String category=request.getParameter("category");
             String description=request.getParameter("description");
             String locationFound=request.getParameter("locationFound");
-            String locker=request.getParameter("locker");
-            if (locker == null || locker.trim().isEmpty()) {
-                locker = request.getParameter("lockerStation");
-            }
+            String locker = request.getParameter("lockerStation");
             
             if(locker==null || locker.trim().isEmpty()){
                 locker=getInitParameter("defaultLocker");

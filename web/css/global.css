@@ -8,22 +8,14 @@ and open the template in the editor.
     Author     : caitlinjuliaamparo
 */
 :root {
-    --sky-top:        #57B4EB;
-    --sky-mid:        #8FD0F5;
-    --sky-bottom:     #CBEBFC;
+    --sky-light:      #E6F4FB;
     --frame-gray:     #3E3935;
     --frame-border:   #2C231B;
-    --frame-shadow:   0 16px 36px rgba(34, 62, 84, 0.22);
     --green-dark:     #496926;
     --green-header:   #5E8235;
-    --green-dot:      rgba(255, 255, 255, 0.16);
-    --green-border:   #3C571E;
-    --matcha-primary: #76974B;
-    --matcha-deep:    #5B7735;
     --matcha-light:   #EEF4E3;
     --cocoa-dark:     #4E3B2C;
     --cocoa-muted:    #7C6E63;
-    --butter-yellow:  #F7DF7A;
     --butter-light:   #FDF7DE;
     --terracotta:     #E57361;
     --terracotta-bg:  #FCEBE8;
@@ -33,10 +25,8 @@ and open the template in the editor.
     --bg-card:        #FFFFFF;
     --border-warm:    #DCD4C6;
     --border-light:   #EDE8DE;
-    --radius-sm:      8px;
     --radius-md:      14px;
     --radius-lg:      18px;
-    --radius-frame:   20px;
     --radius-pill:    999px;
     --shadow-card:    0 4px 12px rgba(78, 59, 44, 0.06);
 }
@@ -244,13 +234,6 @@ body {
     margin-bottom: 0;
 }
 
-.grid-4 {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1.15rem;
-    margin-bottom: 1.5rem;
-}
-
 /* ALERTS */
 .alert {
     padding: 0.85rem 1.2rem;
@@ -363,11 +346,6 @@ body {
     background-color: var(--green-dark);
 }
 
-.btn-danger {
-    background-color: var(--terracotta);
-    color: #FFFFFF;
-}
-
 .btn-secondary {
     background-color: #FFFFFF;
     color: var(--cocoa-dark);
@@ -467,13 +445,6 @@ body {
 }
 
 /* BADGES */
-.badge-group {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem;
-    align-items: center;
-}
-
 .badge {
     display: inline-flex;
     align-items: center;
@@ -495,18 +466,6 @@ body {
     background-color: var(--sky-light); 
     color: #176082; 
     border: 1px solid #B6DCEB; 
-}
-
-.badge-yellow { 
-    background-color: var(--butter-light); 
-    color: #8C6A0A; 
-    border: 1px solid #E6D37E; 
-}
-
-.badge-red { 
-    background-color: var(--terracotta-bg); 
-    color: #9E2614; 
-    border: 1px solid #EBB3AB; 
 }
 
 
@@ -569,9 +528,6 @@ body {
     .grid-2 {
         grid-template-columns: 1fr;
     }
-    .grid-4 {
-        grid-template-columns: repeat(2, 1fr);
-    }
 }
 
 @media (max-width: 768px) {
@@ -633,7 +589,7 @@ body {
         padding: 0.65rem 0.75rem;
         font-size: 0.82rem;
     }
-    .grid-2, .grid-4 {
+    .grid-2 {
         grid-template-columns: 1fr;
     }
     .app-footer {
