@@ -5,10 +5,18 @@
 --%>
 
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-<%@ page import="java.text.SimpleDateFormat, java.util.Date, java.util.concurrent.atomic.AtomicInteger" %>
+<%@ page import="java.util.concurrent.atomic.AtomicInteger" %>
 <%
     AtomicInteger counter = (AtomicInteger) application.getAttribute("visitorCounter");
-    int visitorCount = (counter != null) ? counter.incrementAndGet() : 0;
+    int visitorCount = 0;
+    if (counter != null) {
+        if (request.getRequestURI().endsWith("/login.jsp")) {
+            visitorCount = counter.incrementAndGet();
+        } else {
+            visitorCount = counter.get();
+        }
+    }
+    String currentDateTime = (String) application.getAttribute("currentDateTime");
 %>
 
             </main>
@@ -26,7 +34,7 @@
             </div>
             <div class="footer-right">
                 <div class="footer-date">
-                    Live Server Time: <span><%= new SimpleDateFormat("MMMM dd, yyyy - hh:mm:ss a").format(new Date()) %></span>
+                    Live Server Time: <span><%= (currentDateTime != null) ? currentDateTime : "Unavailable" %></span>
                 </div>
                 <div class="footer-date">
                     Public Visitors: <span><%= visitorCount %></span>

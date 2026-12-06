@@ -28,11 +28,6 @@ public class LoginServlet extends HttpServlet{
         String studentUser=getInitParameter("studentUser");
         String studentPass=getInitParameter("studentPass");//reads configed
         
-        AtomicInteger counter=(AtomicInteger) getServletContext().getAttribute("visitorCounter");
-        if(counter!=null){
-            counter.incrementAndGet();
-        }//++visitorCounter
-        
         User loggedUser=null;
         
         if(username!=null && password!=null){
