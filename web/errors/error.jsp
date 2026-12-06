@@ -4,17 +4,17 @@
     Author     : JIllianne
 --%>
 
-<%@page contentType="text/html" pageEncoding="UTF-8" isErrorPage="true"%>
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Application Error</title>
-    </head>
-    <body style="font-family: Arial, sans-serif; text-align: center; padding: 50px;">
-        <h2>Application Error Encountered</h2>
-        <p>An unexpected error occurred. Try again later.</p>
-        <a href="${pageContext.request.contextPath}/index.jsp">Return to Home</a>
-    </body>
-</html>
+<%@page contentType="text/html;charset=UTF-8" language="java" isErrorPage="true" %>
+<jsp:include page="/WEB-INF/includes/header.jsp" />
+<div class="card" style="max-width: 640px; margin: 24px auto; text-align: center;">
+    <p style="font-size: 3.25rem; font-weight: 800; color: var(--terracotta); margin: 0;">Error</p>
+    <h2>Application Error Encountered</h2>
+    <p style="color: var(--cocoa-muted); margin: 0.75rem 0 1.25rem 0;">
+        An unexpected error occurred. Try again later.
+    </p>
+    <div class="btn-group" style="justify-content: center;">
+        <a href="javascript:history.back()" class="btn btn-secondary">Go Back</a>
+        <a href="${pageContext.request.contextPath}/index.jsp" class="btn btn-primary">Return to Home</a>
+    </div>
+</div>
+<jsp:include page="/WEB-INF/includes/footer.jsp" />
