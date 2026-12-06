@@ -44,7 +44,7 @@
                             boolean isClaimed = "CLAIMED".equalsIgnoreCase(item.getStatus());
                 %>
                 <tr>
-                    <td><strong>#-<%= item.getId() %></strong></td>
+                    <td><strong>#LF-<%= item.getId() %></strong></td>
                     <td><%= item.getTitle() %></td>
                     <td><%= item.getCategory() %></td>
                     <td><%= item.getLocationFound() %></td>
