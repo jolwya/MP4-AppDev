@@ -17,6 +17,9 @@
     boolean isReport = currentUri.endsWith("/report-item.jsp");
     boolean isAdminDash = currentUri.endsWith("/admin-dashboard.jsp");
     boolean isStudentDash = currentUri.endsWith("/student-dashboard.jsp");
+    boolean isErrorPage = currentUri.contains("/errors/")
+            || request.getAttribute("javax.servlet.error.status_code") != null
+            || request.getAttribute("javax.servlet.error.exception") != null;
 %>
 <!DOCTYPE html>
 <html lang="en">
@@ -37,7 +40,7 @@
     </header>
 
     <div class="app-shell">
-        <% if (currentUser != null) { %>
+        <% if (currentUser != null && !isErrorPage) { %>
         <aside class="app-sidebar">
             <div class="sidebar-section-label">Navigation</div>
             <nav class="sidebar-nav">
