@@ -47,8 +47,8 @@
             <div class="form-group">
                 <label for="locationFound">Location Found *</label>
                 <select id="locationFound" name="locationFound" class="form-control" required>
-                    <option value="Central Laboratory">Central Laboratory</option>
                     <option value="Main Building">Main Building</option>
+                    <option value="Central Laboratory">Central Laboratory</option>
                     <option value="Beato Angelico Building">Beato Angelico Building</option>
                     <option value="Buenaventura Garcia Paredes, O.P. Building">Buenaventura Garcia Paredes, O.P. Building</option>
                     <option value="Roque Ruano Building">Roque Ruaño Building</option>
