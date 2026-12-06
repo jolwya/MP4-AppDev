@@ -27,7 +27,8 @@
     <header class="app-header">
         <div class="header-inner">
             <span class="header-title">Lost &amp; Found:</span>
-            <span class="header-meta"> 2CSC &bull; ICS2608 &bull; Amparo, Caitlin Julia &bull; Reyes, Aisha Jullienne &bull; Lorenzo, Jillianne</span>
+            <span class="header-meta">ICS2608 &bull; Amparo, Caitlin Julia &bull; Reyes, Aisha Jullienne &bull; Lorenzo, Jillianne</span>
+            <span class="header-title">2CSC</span>
         </div>
     </header>
 
