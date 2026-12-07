@@ -55,7 +55,7 @@
                     <option value="Albertus Magnus Building">Albertus Magnus Building</option>
                     <option value="St. Martin de Porres Building">St. Martin de Porres Building</option>
                     <option value="St. Raymund de Peñafort Building">St. Raymund de Peñafort Building</option>
-                    <option value="Q-Pavilion">Quadricentennial Pavilion</option>
+                    <option value="Quadricentennial Pavilion">Quadricentennial Pavilion</option>
                     <option value="St. Pier Giorgio Frassati, O.P. Building">St. Pier Giorgio Frassati, O.P. Building</option>
                 </select>
             </div>
