@@ -57,7 +57,7 @@ public class AppContextListener implements ServletContextListener{
                 "Scientific Calculator",
                 "Electronics",
                 "Casio fx-991EX Classwiz",
-                "Fr. Blanco Building",
+                "Beato Angelico Building",
                 "Locker 104",
                 "CLAIMED",
                 new Date(),
