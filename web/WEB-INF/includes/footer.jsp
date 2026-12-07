@@ -7,14 +7,11 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <%@ page import="java.util.concurrent.atomic.AtomicInteger" %>
 <%
+    boolean isLandingPage = request.getRequestURI().endsWith("/login.jsp");
     AtomicInteger counter = (AtomicInteger) application.getAttribute("visitorCounter");
     int visitorCount = 0;
-    if (counter != null) {
-        if (request.getRequestURI().endsWith("/login.jsp")) {
-            visitorCount = counter.incrementAndGet();
-        } else {
-            visitorCount = counter.get();
-        }
+    if (counter != null && isLandingPage) {
+        visitorCount = counter.incrementAndGet();
     }
     String currentDateTime = (String) application.getAttribute("currentDateTime");
 %>
@@ -32,11 +29,13 @@
                     Live Server Time: <span><%= (currentDateTime != null) ? currentDateTime : "Unavailable" %></span>
                 </div>
             </div>
+            <% if (isLandingPage) { %>
             <div class="footer-right">
                 <div class="footer-date">
                     Public Visitors: <span><%= visitorCount %></span>
                 </div>
             </div>
+            <% } %>
         </div>
     </footer>
 
